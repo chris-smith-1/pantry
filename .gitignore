@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+apps/web/dist/
+
+# Environment
+.env
+.env.local
+.env.example
+apps/api/.env
+apps/web/.env.local
+
+# Go
+apps/api/bin/
+*.exe
+*.test
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

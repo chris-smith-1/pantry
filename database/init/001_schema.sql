@@ -1,0 +1,11 @@
+CREATE TABLE IF NOT EXISTS meals (
+    id BIGINT AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(255) NOT NULL,
+    created_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    updated_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP
+);
+
+INSERT INTO meals (name) VALUES
+    ('Spaghetti Bolognese'),
+    ('Chicken Stir Fry'),
+    ('Vegetable Soup');
